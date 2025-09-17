@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#root{
+    height: 100vh;
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    background-color: #F9F9F9;
+}
